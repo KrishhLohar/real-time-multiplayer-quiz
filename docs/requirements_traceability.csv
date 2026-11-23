@@ -1,0 +1,7 @@
+requirement,implementation,evidence
+R8-01 room lifecycle,server/rooms.js and src/main.tsx,room rules tests and browser lobby
+R8-02 synchronized questions,server/rooms.js,real WebSocket test and three-tab walkthrough
+R8-03 one answer and deadlines,server/rooms.js,duplicate/stale/late/boundary tests
+R8-04 score and leaderboard,server/rooms.js,full-game test and matching browser 300/200 results
+R8-05 disconnect/close,server/rooms.js,room isolation and socket close tests
+R8-06 malformed messages,server/index.js,wire malformed JSON test
