@@ -25,3 +25,15 @@ Localhost deployment, no accounts/persistence/rejoin into a started game. Restar
 ## Final acceptance
 
 Pending owner's independent walkthrough and explicit decision. No license has been selected for owner code; third-party license terms remain applicable. Repository access transfer/revocation is unnecessary while the repository stays owned by the owner's account.
+
+## Publication evidence
+
+Private repository: https://github.com/KrishhLohar/Real_Time_Multiplayer_Quiz_Rooms
+
+Verified implementation commit: ebf378a4242cf36bc50822bbadc4b349d4762b85
+
+Clean Ubuntu/Node 24 CI passed installation, tests, build and audit: https://github.com/KrishhLohar/Real_Time_Multiplayer_Quiz_Rooms/actions/runs/45162032070
+
+The final handover documentation is committed after this verified implementation; owner acceptance remains pending. A v1.0.0 release identifies the delivered source and reports.
+
+The final quiz homepage was also inspected at 390px width in Chrome: content width equalled viewport width (390px), and no console errors were observed.
